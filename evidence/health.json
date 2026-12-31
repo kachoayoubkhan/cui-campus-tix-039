@@ -1,0 +1,18 @@
+[
+  {
+    "status": "healthy",
+    "uptime": 1.8068113,
+    "timestamp": "2026-12-31T04:22:35.890Z",
+    "dependencies": {
+      "api": "up"
+    }
+  },
+  {
+    "status": "unhealthy",
+    "uptime": 1.8668511,
+    "timestamp": "2026-12-31T04:22:38.091Z",
+    "dependencies": {
+      "api": "down"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+evidence/
+test-results/
+playwright-report/
+.data/
+.env*
+*.log
+*.zip
+*.tsbuildinfo
+.git/
+node_modules/
+.next/

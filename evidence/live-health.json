@@ -1,0 +1,13 @@
+{
+  "url": "https://cui-campus-tix-039.vercel.app/api/health",
+  "httpStatus": 200,
+  "correlationId": "exam-FA23-BCS-039",
+  "response": {
+    "status": "healthy",
+    "uptime": 10.326851256,
+    "timestamp": "2026-12-31T04:22:49.109Z",
+    "dependencies": {
+      "api": "up"
+    }
+  }
+}

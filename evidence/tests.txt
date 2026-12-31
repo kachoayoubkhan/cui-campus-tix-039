@@ -1,0 +1,17 @@
+
+> cui-campus-tix-039@1.0.0 test
+> jest --runInBand --verbose && playwright test
+
+Test Suites: 2 passed, 2 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        3.065 s
+Ran all test suites.
+
+Running 3 tests using 1 worker
+
+  ok 1 e2e\reservations.spec.ts:15:1 › student1 reserves a seat, persists it and rolls back a 409 (15.4s)
+  ok 2 e2e\reservations.spec.ts:63:1 › catalogue search, pagination, mobile layout and custom 404 (4.6s)
+  ok 3 e2e\reservations.spec.ts:85:1 › staff can advance status but cannot reverse it (4.4s)
+
+  3 passed (35.6s)
