@@ -9,3 +9,4 @@ playwright-report/
 .git/
 node_modules/
 .next/
+/*.docx

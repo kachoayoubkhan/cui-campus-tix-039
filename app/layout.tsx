@@ -25,10 +25,7 @@ export default function Layout({children}: {children: React.ReactNode}) {
     </header>
     <main id="content" className="wrap flex-1 pb-16">{children}</main>
     <footer className="border-t border-ink/20">
-      <div className="wrap flex flex-wrap justify-between gap-2 py-6 text-sm font-semibold">
-        <span>COMSATS University Islamabad</span>
-        <span>Kacho Ayoub Khan <span className="ml-3 font-medium">FA23-BCS-039</span></span>
-      </div>
+      <p className="wrap py-6 text-center text-sm font-semibold">COMSATS University Islamabad</p>
     </footer>
   </body></html>;
 }

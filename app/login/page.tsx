@@ -20,7 +20,7 @@ export default async function Login({searchParams}: {searchParams: Promise<{call
       <p className="text-muted mt-3 mb-6">Use your campus account to manage reservations.</p>
       <LoginForm destination={destination}/>
       <details className="mt-6 text-sm text-muted">
-        <summary className="font-bold cursor-pointer">Lab demo accounts</summary>
+        <summary className="font-bold cursor-pointer">Demo accounts</summary>
         <p className="mt-2">Sign in as <b>student1</b> or <b>staff1</b> with password <b>pass1234</b>.</p>
       </details>
     </div>
